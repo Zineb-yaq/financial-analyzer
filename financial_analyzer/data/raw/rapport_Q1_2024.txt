@@ -1,0 +1,53 @@
+RAPPORT FINANCIER TRIMESTRIEL - Q1 2024
+Entreprise : TechMaroc S.A.
+Période : Janvier - Mars 2024
+
+=== COMPTE DE RÉSULTAT ===
+Chiffre d'affaires : 12 450 000 MAD
+  - Produits logiciels : 7 800 000 MAD
+  - Services & consulting : 4 650 000 MAD
+
+Charges d'exploitation :
+  - Masse salariale : 5 200 000 MAD
+  - Infrastructure cloud : 890 000 MAD
+  - Marketing & commercial : 1 100 000 MAD
+  - Charges générales : 620 000 MAD
+Total charges : 7 810 000 MAD
+
+EBITDA : 4 640 000 MAD
+Marge EBITDA : 37.3%
+
+Résultat d'exploitation (EBIT) : 4 100 000 MAD
+Marge opérationnelle : 32.9%
+
+Résultat net : 2 870 000 MAD
+Marge nette : 23.1%
+
+=== BILAN SIMPLIFIÉ ===
+Actif total : 45 200 000 MAD
+  - Actif circulant : 18 900 000 MAD
+    * Trésorerie : 6 200 000 MAD
+    * Créances clients : 9 800 000 MAD
+    * Stocks : 2 900 000 MAD
+  - Actif immobilisé : 26 300 000 MAD
+
+Passif total : 45 200 000 MAD
+  - Capitaux propres : 28 500 000 MAD
+  - Dettes financières : 10 200 000 MAD
+  - Dettes fournisseurs : 6 500 000 MAD
+
+=== KPIs CLÉS ===
+Ratio de liquidité générale : 2.9
+Ratio d'endettement (D/E) : 0.36
+ROE (Return on Equity) : 10.1%
+ROA (Return on Assets) : 6.4%
+DSO (Days Sales Outstanding) : 72 jours
+
+=== EFFECTIFS ===
+Effectif total : 145 employés
+Coût moyen par employé : 35 862 MAD/mois
+
+=== COMMENTAIRES DIRECTION ===
+Le Q1 2024 affiche une performance solide avec une croissance du CA de 8% vs Q1 2023.
+La marge nette se maintient au-dessus de 23%, portée par l'optimisation des coûts infrastructure.
+Le DSO à 72 jours reste un point de vigilance ; un plan de recouvrement a été lancé.

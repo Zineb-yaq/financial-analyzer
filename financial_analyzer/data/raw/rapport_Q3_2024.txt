@@ -1,0 +1,55 @@
+RAPPORT FINANCIER TRIMESTRIEL - Q3 2024
+Entreprise : TechMaroc S.A.
+Période : Juillet - Septembre 2024
+
+=== COMPTE DE RÉSULTAT ===
+Chiffre d'affaires : 14 200 000 MAD
+  - Produits logiciels : 9 500 000 MAD
+  - Services & consulting : 4 700 000 MAD
+
+Charges d'exploitation :
+  - Masse salariale : 5 700 000 MAD
+  - Infrastructure cloud : 1 100 000 MAD
+  - Marketing & commercial : 1 050 000 MAD
+  - Charges générales : 710 000 MAD
+Total charges : 8 560 000 MAD
+
+EBITDA : 5 640 000 MAD
+Marge EBITDA : 39.7%
+
+Résultat d'exploitation (EBIT) : 5 050 000 MAD
+Marge opérationnelle : 35.6%
+
+Résultat net : 3 535 000 MAD
+Marge nette : 24.9%
+
+=== BILAN SIMPLIFIÉ ===
+Actif total : 51 200 000 MAD
+  - Actif circulant : 22 100 000 MAD
+    * Trésorerie : 8 500 000 MAD
+    * Créances clients : 10 200 000 MAD
+    * Stocks : 3 400 000 MAD
+  - Actif immobilisé : 29 100 000 MAD
+
+Passif total : 51 200 000 MAD
+  - Capitaux propres : 33 200 000 MAD
+  - Dettes financières : 9 800 000 MAD
+  - Dettes fournisseurs : 8 200 000 MAD
+
+=== KPIs CLÉS ===
+Ratio de liquidité générale : 2.7
+Ratio d'endettement (D/E) : 0.30
+ROE (Return on Equity) : 10.6%
+ROA (Return on Assets) : 6.9%
+DSO (Days Sales Outstanding) : 65 jours
+
+=== EFFECTIFS ===
+Effectif total : 158 employés
+Coût moyen par employé : 36 076 MAD/mois
+
+=== COMMENTAIRES DIRECTION ===
+Excellent Q3 : meilleure performance de l'année. Le nouveau produit SaaS lancé en Q2 génère déjà 1.2M MAD.
+La marge EBITDA franchit les 39%, portée par l'effet de levier opérationnel.
+Le DSO s'améliore fortement à 65 jours grâce au plan de recouvrement.
+La trésorerie rebondit à 8.5M MAD, niveau historiquement haut.
+L'endettement recule à 0.30 (D/E), structure financière assainie.

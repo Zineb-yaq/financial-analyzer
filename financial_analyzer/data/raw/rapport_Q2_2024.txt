@@ -1,0 +1,54 @@
+RAPPORT FINANCIER TRIMESTRIEL - Q2 2024
+Entreprise : TechMaroc S.A.
+Période : Avril - Juin 2024
+
+=== COMPTE DE RÉSULTAT ===
+Chiffre d'affaires : 13 100 000 MAD
+  - Produits logiciels : 8 400 000 MAD
+  - Services & consulting : 4 700 000 MAD
+
+Charges d'exploitation :
+  - Masse salariale : 5 450 000 MAD
+  - Infrastructure cloud : 950 000 MAD
+  - Marketing & commercial : 1 250 000 MAD
+  - Charges générales : 680 000 MAD
+Total charges : 8 330 000 MAD
+
+EBITDA : 4 770 000 MAD
+Marge EBITDA : 36.4%
+
+Résultat d'exploitation (EBIT) : 4 200 000 MAD
+Marge opérationnelle : 32.1%
+
+Résultat net : 2 940 000 MAD
+Marge nette : 22.4%
+
+=== BILAN SIMPLIFIÉ ===
+Actif total : 47 800 000 MAD
+  - Actif circulant : 19 500 000 MAD
+    * Trésorerie : 5 800 000 MAD
+    * Créances clients : 10 900 000 MAD
+    * Stocks : 2 800 000 MAD
+  - Actif immobilisé : 28 300 000 MAD
+
+Passif total : 47 800 000 MAD
+  - Capitaux propres : 30 200 000 MAD
+  - Dettes financières : 10 100 000 MAD
+  - Dettes fournisseurs : 7 500 000 MAD
+
+=== KPIs CLÉS ===
+Ratio de liquidité générale : 2.6
+Ratio d'endettement (D/E) : 0.33
+ROE (Return on Equity) : 9.7%
+ROA (Return on Assets) : 6.2%
+DSO (Days Sales Outstanding) : 76 jours
+
+=== EFFECTIFS ===
+Effectif total : 152 employés
+Coût moyen par employé : 35 855 MAD/mois
+
+=== COMMENTAIRES DIRECTION ===
+Le Q2 2024 maintient la dynamique de croissance avec +5.2% vs Q1 2024.
+La hausse des charges marketing (+13.6%) est liée au lancement d'un nouveau produit SaaS.
+Préoccupation sur le DSO qui monte à 76 jours (+4 jours vs Q1). La trésorerie recule à 5.8M MAD.
+Le recrutement de 7 nouveaux collaborateurs explique la hausse de la masse salariale.

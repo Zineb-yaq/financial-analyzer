@@ -1,0 +1,49 @@
+BENCHMARKS SECTORIELS - Secteur Tech/SaaS Maroc & Afrique du Nord 2024
+Source : Données agrégées secteur technologique MENA
+
+=== MOYENNES SECTORIELLES (Entreprises tech 100-300 employés) ===
+
+Marges :
+  - Marge EBITDA moyenne : 28-35%
+  - Marge opérationnelle moyenne : 20-28%
+  - Marge nette moyenne : 15-20%
+
+Rentabilité :
+  - ROE moyen secteur : 8-12%
+  - ROA moyen secteur : 5-8%
+
+Liquidité & dette :
+  - Ratio de liquidité générale moyen : 2.0-3.0
+  - Ratio D/E moyen : 0.3-0.6
+  - DSO moyen secteur tech : 60-80 jours
+
+Croissance :
+  - Croissance CA annuelle moyenne : 10-20% (segment SaaS)
+  - Croissance CA annuelle moyenne : 5-10% (segment services)
+
+=== ENTREPRISES COMPARABLES (anonymisées) ===
+
+Entreprise A (SaaS B2B, 130 emp.) :
+  - CA annuel : 42M MAD
+  - Marge nette : 18.5%
+  - DSO : 68 jours
+  - ROE : 9.2%
+
+Entreprise B (Tech services, 200 emp.) :
+  - CA annuel : 58M MAD
+  - Marge nette : 16.8%
+  - DSO : 74 jours
+  - ROE : 8.7%
+
+Entreprise C (SaaS + services, 180 emp.) :
+  - CA annuel : 51M MAD
+  - Marge nette : 21.3%
+  - DSO : 62 jours
+  - ROE : 11.4%
+
+=== TENDANCES SECTORIELLES 2024 ===
+- Pression sur les marges due à la hausse des coûts cloud (+15% en moyenne)
+- Consolidation du marché : les acteurs avec DSO < 70j surperforment
+- Valorisation moyenne secteur : 4-6x le CA annuel pour les SaaS purs
+- Recrutement tech : pénurie de profils seniors, +8% coût salarial moyen
+- Adoption IA : les entreprises intégrant l'IA dans leurs produits affichent +25% de croissance
